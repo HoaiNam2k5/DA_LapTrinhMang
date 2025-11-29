@@ -1,0 +1,18 @@
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatClient3\bin\Debug\ChatClient3.exe.config
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatClient3\bin\Debug\ChatClient3.exe
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatClient3\bin\Debug\ChatClient3.pdb
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatClient3\obj\Debug\ChatClient3.csproj.AssemblyReference.cache
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatClient3\obj\Debug\ChatClient3.Properties.Resources.resources
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatClient3\obj\Debug\ChatClient3.csproj.GenerateResource.cache
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatClient3\obj\Debug\ChatClient3.csproj.CoreCompileInputs.cache
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatClient3\obj\Debug\ChatClient3.exe
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatClient3\obj\Debug\ChatClient3.pdb
+C:\Users\Nam\Downloads\LTM\ChatClient3\bin\Debug\ChatClient3.exe.config
+C:\Users\Nam\Downloads\LTM\ChatClient3\bin\Debug\ChatClient3.exe
+C:\Users\Nam\Downloads\LTM\ChatClient3\bin\Debug\ChatClient3.pdb
+C:\Users\Nam\Downloads\LTM\ChatClient3\obj\Debug\ChatClient3.csproj.AssemblyReference.cache
+C:\Users\Nam\Downloads\LTM\ChatClient3\obj\Debug\ChatClient3.Properties.Resources.resources
+C:\Users\Nam\Downloads\LTM\ChatClient3\obj\Debug\ChatClient3.csproj.GenerateResource.cache
+C:\Users\Nam\Downloads\LTM\ChatClient3\obj\Debug\ChatClient3.csproj.CoreCompileInputs.cache
+C:\Users\Nam\Downloads\LTM\ChatClient3\obj\Debug\ChatClient3.exe
+C:\Users\Nam\Downloads\LTM\ChatClient3\obj\Debug\ChatClient3.pdb

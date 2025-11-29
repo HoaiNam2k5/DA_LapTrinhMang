@@ -1,0 +1,20 @@
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatCLient\bin\Debug\ChatCLient.exe.config
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatCLient\bin\Debug\ChatCLient.exe
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatCLient\bin\Debug\ChatCLient.pdb
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatCLient\obj\Debug\ChatCLient.csproj.AssemblyReference.cache
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatCLient\obj\Debug\ChatCLient.Properties.Resources.resources
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatCLient\obj\Debug\ChatCLient.csproj.GenerateResource.cache
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatCLient\obj\Debug\ChatCLient.csproj.CoreCompileInputs.cache
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatCLient\obj\Debug\ChatCLient.exe
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatCLient\obj\Debug\ChatCLient.pdb
+E:\LuuDuLieuSinhVien\2033230244_Trương Hồ Phú Quý\doan\ChatCLient\obj\Debug\ChatClient.ClientForm.resources
+C:\Users\Nam\Downloads\LTM\ChatCLient\bin\Debug\ChatCLient.exe.config
+C:\Users\Nam\Downloads\LTM\ChatCLient\bin\Debug\ChatCLient.exe
+C:\Users\Nam\Downloads\LTM\ChatCLient\bin\Debug\ChatCLient.pdb
+C:\Users\Nam\Downloads\LTM\ChatCLient\obj\Debug\ChatCLient.csproj.AssemblyReference.cache
+C:\Users\Nam\Downloads\LTM\ChatCLient\obj\Debug\ChatClient.ClientForm.resources
+C:\Users\Nam\Downloads\LTM\ChatCLient\obj\Debug\ChatCLient.Properties.Resources.resources
+C:\Users\Nam\Downloads\LTM\ChatCLient\obj\Debug\ChatCLient.csproj.GenerateResource.cache
+C:\Users\Nam\Downloads\LTM\ChatCLient\obj\Debug\ChatCLient.csproj.CoreCompileInputs.cache
+C:\Users\Nam\Downloads\LTM\ChatCLient\obj\Debug\ChatCLient.exe
+C:\Users\Nam\Downloads\LTM\ChatCLient\obj\Debug\ChatCLient.pdb
